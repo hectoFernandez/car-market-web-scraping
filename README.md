@@ -1,6 +1,6 @@
 Programming for Data Science and Artificial Intelligence – Practice Part Two
 
-The folder **practica_2_grupo_02.zip** is structured into **one main folder and two files**.
+The project is structured into **one main folder and two files**.
 
 ## 1. Folder: codigo_python
 
