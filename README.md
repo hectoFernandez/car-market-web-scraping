@@ -1,63 +1,144 @@
-Progamacion para Ciencia de Datos e Inteligencia Artificial – practica parte dos
-La carpeta practica_2_grupo_02.zip   está estructurada en 1 carpeta y dos archivos:
-+ Carpeta  código_python: la cual contiene los siguientes archivos:
-1. codigo_python_parte_1_actualizado: esta carpeta contiene los scripts de la parte 1, los cuales han sido actualizados debido a que hemos ampliado el número de coches que buscamos para tener más datos y hemos extraído datos de una página adicional por falta de coches. Esta carpeta esta formada por dos archivos:
+Programming for Data Science and Artificial Intelligence â€“ Practice Part Two
 
-a. Script Programa_coches.py: este script es el main de la parte 1, el cual contiene la función que se encarga de transformar los datos a CSV y las llamadas a las funciones. Para su ejecución es necesario descomentar en el main las funciones que se quieran ejecutar.
+The folder **practica_2_grupo_02.zip** is structured into **one main folder and two files**.
 
-b. Carpeta Pagina_coches: esta carpeta contiene tantos scripts como paginas hemos seleccionado, siendo cada script las funciones necesarias para realizar el web scrapping de dicha página. Hemos hecho uno por cada página debido a que el modo de extracción de datos varía según la página. Ahora voy a mencionar brevemente el contenido de esta carpeta, ya que esta sección solo es una actualización:
+## 1. Folder: codigo_python
 
-i. autocasion.py:  script que extrae los datos de la página de autocasion. Este script es la nueva página que hemos añadido.
+This folder contains the following elements:
 
-ii. Autoscout24_francia.py:  script que extrae los datos de la pagina de Autoscout 24, especialmente de Francia.
+### 1.1 Folder: codigo_python_parte_1_actualizado
 
-iii. Autoscout24_holanda.py:  script que extrae los datos de la página de Autoscout 24, especialmente de Holanda.
+This folder contains the scripts from **Part 1**, which have been updated because we increased the number of cars collected in order to obtain more data. Additionally, we extracted data from an extra website due to a lack of vehicles in the original sources.
 
+This folder contains two elements:
 
-iv. clicar.py: script que extrae los datos de la página de clicars
+#### a. Script: Programa_coches.py
 
-v. cochesmobile.py: script que extrae los datos de la página de cochesmobile.
+This script is the **main file of Part 1**. It contains the function responsible for transforming the collected data into **CSV files** and the calls to the scraping functions.
 
-vi. Flexicar.py: script que extrae los datos de la página de flexicar.
+To run the script, the functions you want to execute must be **uncommented in the main file**.
 
-vii. Ocasion_plus_final.py: script que extrae los datos de la página de ocasionplus.
+#### b. Folder: Pagina_coches
 
-Por último, mencionar que hemos eliminado el script de olx por la falta de datos en esa página.
+This folder contains **one script per website**, each implementing the functions required to perform the web scraping for that specific page.
 
+We created one script per website because the **data extraction process varies depending on the structure of each site**.
 
-2. csv_generados: carpeta que contiene los csv generados al realizar el scrapeo de los datos a las páginas de coches.
+The scripts included are:
 
+- **autocasion.py**  
+  Script that extracts data from the Autocasion website. This is the **new page we added** in this update.
 
-3. transformación_y_análisis: carpeta que contiene todos los materiales que hemos utilizado para el desarrollo de la segunda entrega de la práctica. Esta carpeta contiene tanto los cvs utilizados como los notebooks donde elaborado las transformaciones y gráficas necesarias. A continuación, primero voy a mencionar todos los csv que se han utilizado al principio:
-a. autocasion.csv
-b. Autoscout24_francia.csv
-c. Autoscout24_holanda.csv
-d. clicar.csv
-e. cochesmobile.csv
-f. flexicar.csv
-g. ocasionplus.csv
-Ahora, mencionaré aquellos csv utilizados, pero que se han generado tras la limpieza de los anteriores, con sus transformaciones necesarias:
-h. coches_alemania.csv : surge de la limpieza del csv cochesmobile.csv .
-i. coches_holanda.csv: surge de la limpieza del csv Autoscout24_holanda.csv .
-j. coches_españa.csv: surge de la limpieza y fusión de los csv autocasion.csv, clicar.csv, flexicar.csv y ocasionplus.csv
-k. coches_francia.csv: surge de la limpieza del csv Autoscout24_francia.csv
-Por último vamos a mencionar y comentar los diferentes notebooks de la carpeta:
-l. Limpieza.ipynb: este notebook contiene el proceso de limpieza de los csv, donde inicialmente se leen los csv originales y en cada bloque de código se limpia el csv correspondiente y se guarda este nuevo csv  bajo un nombre nuevo (son los csv generados). Este notebook es el principal, ya que se encarga de preparar los datos para los siguientes.
+- **Autoscout24_francia.py**  
+  Script that extracts data from Autoscout24, specifically from listings in **France**.
 
-m. año_pais.ipynb: este notebook  lee los nuevos csv y genera las graficas que corresponden a los años de matriculación de cada modelo según el país. Para llevar a cabo esto, se han hecho 4 subplot, uno por país, donde para obtener los datos necesarios para las gráficas hemos ido eligiendo la marca correspondiente y  agrupando por año.
+- **Autoscout24_holanda.py**  
+  Script that extracts data from Autoscout24, specifically from listings in **the Netherlands**.
 
+- **clicar.py**  
+  Script that extracts data from the Clicars website.
 
-n. kilometraje_precio.ipynb: este notebook lee los nuevos csv  y genera las gráficas  de la relación kilometraje precio de cada marca en el país que corresponde. Generamos 4 graficas divididas cada una en 2 subplot, agrupando en cada uno 3 marcas. Para obtener los datos el proceso que hemos realizado ha sido acceder en el csv correspondiente a las filas cuyo nombre correspondiese al de la marca, accedemos a las columnas kilometro y precio y eliminamos si hay algún dato igual para que la gráfica quede más clara. Por último, generamos la gráfica con ayuda del módulo seaborn. 
+- **cochesmobile.py**  
+  Script that extracts data from the Cochesmobile website.
 
-o. coches_paises.ipynb: este notebook lee los nuevos csv y  agrupa las mismas marcas de coche de cada país, añadiendo una columna para identificar de que país, esto con la finalidad de poder  hacer las gráficas que comparen la cantidad del mismo coche que se compra por país.
+- **Flexicar.py**  
+  Script that extracts data from the Flexicar website.
 
-Para el desarrollo de la práctica 2 las dependencias utilizadas han sido:
-+ selenium==4.25.0
-+ webdriver-manager==4.0.2
-+ matplotlib==3.9.2
-+ pandas==2.2.3  
-+ seaborn==0.13.2
+- **Ocasion_plus_final.py**  
+  Script that extracts data from the OcasionPlus website.
 
-+ presentación.pdf: presentación en formato pdf de la practica.
+Finally, it is worth mentioning that **the OLX script was removed due to the lack of available data on that website**.
 
-+ README.txt : archivo de texto plano que explica la estructura de la carpeta.
+---
+
+## 2. Folder: csv_generados
+
+This folder contains the **CSV files generated after scraping the data from the car websites**.
+
+---
+
+## 3. Folder: transformacion_y_analisis
+
+This folder contains all the materials used to develop the **second part of the project**. It includes both the CSV files used and the notebooks where the **data transformations and visualizations** were performed.
+
+### 3.1 Original CSV files
+
+The following CSV files were initially used:
+
+- autocasion.csv  
+- Autoscout24_francia.csv  
+- Autoscout24_holanda.csv  
+- clicar.csv  
+- cochesmobile.csv  
+- flexicar.csv  
+- ocasionplus.csv  
+
+### 3.2 Cleaned and processed CSV files
+
+These CSV files were generated after cleaning and transforming the original datasets:
+
+- **coches_alemania.csv**  
+  Generated from cleaning the dataset `cochesmobile.csv`.
+
+- **coches_holanda.csv**  
+  Generated from cleaning `Autoscout24_holanda.csv`.
+
+- **coches_espaÃ±a.csv**  
+  Generated from cleaning and merging the datasets `autocasion.csv`, `clicar.csv`, `flexicar.csv`, and `ocasionplus.csv`.
+
+- **coches_francia.csv**  
+  Generated from cleaning `Autoscout24_francia.csv`.
+
+---
+
+### 3.3 Notebooks used for analysis
+
+The following notebooks were created to process and analyze the data:
+
+#### Limpieza.ipynb
+This notebook contains the **data cleaning pipeline**. It reads the original CSV files and, in each code block, cleans the corresponding dataset and saves a new processed CSV file.  
+
+This notebook is the **main one**, since it prepares the data for the subsequent analysis.
+
+#### aÃ±o_pais.ipynb
+This notebook reads the processed CSV files and generates **graphs showing the registration year distribution by country**.
+
+Four subplots are created (one per country). For each country, the analysis groups vehicles by **brand and year** to generate the visualizations.
+
+#### kilometraje_precio.ipynb
+This notebook reads the processed CSV files and generates **price vs mileage graphs for each brand in the corresponding country**.
+
+Four graphs are generated, each containing two subplots, where **three brands are grouped per subplot**.
+
+To obtain the data, the notebook:
+- filters rows corresponding to each brand
+- selects the **mileage and price columns**
+- removes duplicate values to improve visualization
+- generates the final graphs using the **Seaborn library**
+
+#### coches_paises.ipynb
+This notebook reads the processed CSV files and **groups the same car brands across different countries**.
+
+A column is added to identify the country of origin. This allows generating graphs that compare **how many units of the same brand are sold in each country**.
+
+---
+
+## Dependencies
+
+The following dependencies were used to develop this project:
+
+- selenium==4.25.0
+- webdriver-manager==4.0.2
+- matplotlib==3.9.2
+- pandas==2.2.3
+- seaborn==0.13.2
+
+---
+
+## Additional Files
+
+- **presentacion.pdf**  
+  Presentation of the project in PDF format.
+
+- **README.txt**  
+  Plain text file explaining the structure of the project folder.
